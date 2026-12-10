@@ -1,0 +1,33 @@
+# Python / Node environments & portable binaries
+.venv/
+node_modules/
+lemo-opuscar/tools/node-portable/
+lemo-opuscar/tools/playwright-browsers/
+lemo-opuscar/.lemo-deps.lock/
+**/__pycache__/
+*.pyc
+*.pyo
+*.log
+.DS_Store
+
+# Large model weights & fetched packs
+lemo-opuscar/core/tts/*.onnx
+lemo-opuscar/core/tts/*.bin
+lemo-opuscar/core/assets/polyhaven/*.hdr
+lemo-opuscar/core/audio/instruments/
+
+# Intermediate render outputs (final MP4s live in resultados_finais/)
+lemo-opuscar/films/*/out/
+lemo-opuscar/films/*/*.mp4
+lemo-opuscar/films/*/audio/voices/.cache/
+*.tmp.mp4
+*.bak
+*.orig
+*~
+
+# Demo intermediates from upstream lemo-opuscar
+lemo-opuscar/styles/*/demo/out/
+lemo-opuscar/styles/*/demo/out_*/
+lemo-opuscar/styles/*/demo/chk/
+lemo-opuscar/styles/*/demo/node_modules/
+lemo-opuscar/styles/*/*.mp4
